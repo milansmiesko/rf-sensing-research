@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Research areas</title>
+  <desc id="d">Three areas: radar in the 60 GHz band, Wi-Fi sensing, and embedded systems.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1424"/>
+      <stop offset="1" stop-color="#10223a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- card 1: radar -->
+    <g transform="translate(32 32)">
+      <rect width="360" height="236" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <g transform="translate(52 62)" fill="none" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round">
+        <circle r="6" fill="#38bdf8" stroke="none"/>
+        <path d="M 14 -14 A 20 20 0 0 1 14 14"/>
+        <path d="M 22 -26 A 36 36 0 0 1 22 26" opacity="0.7"/>
+        <path d="M 30 -38 A 52 52 0 0 1 30 38" opacity="0.4"/>
+      </g>
+      <text x="28" y="140" fill="#f0f6fc" font-size="24" font-weight="700">Radar · 60 GHz</text>
+      <text x="28" y="172" fill="#b6c3d3" font-size="17">How much can a small radar</text>
+      <text x="28" y="196" fill="#b6c3d3" font-size="17">sensor tell about a room,</text>
+      <text x="28" y="220" fill="#b6c3d3" font-size="17">and where does it stop?</text>
+    </g>
+    <!-- card 2: wifi -->
+    <g transform="translate(420 32)">
+      <rect width="360" height="236" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <g transform="translate(60 84)" fill="none" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round">
+        <circle r="5.5" fill="#38bdf8" stroke="none"/>
+        <path d="M -16 -16 A 23 23 0 0 1 16 -16"/>
+        <path d="M -29 -29 A 41 41 0 0 1 29 -29" opacity="0.7"/>
+        <path d="M -42 -42 A 59 59 0 0 1 42 -42" opacity="0.4"/>
+      </g>
+      <text x="28" y="140" fill="#f0f6fc" font-size="24" font-weight="700">Wi-Fi sensing</text>
+      <text x="28" y="172" fill="#b6c3d3" font-size="17">Ordinary Wi-Fi signals change</text>
+      <text x="28" y="196" fill="#b6c3d3" font-size="17">with their surroundings. Can</text>
+      <text x="28" y="220" fill="#b6c3d3" font-size="17">that change be read reliably?</text>
+    </g>
+    <!-- card 3: embedded -->
+    <g transform="translate(808 32)">
+      <rect width="360" height="236" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <g transform="translate(30 36)" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round">
+        <rect x="10" y="10" width="44" height="44" rx="6"/>
+        <rect x="22" y="22" width="20" height="20" rx="3" fill="#38bdf8" fill-opacity="0.35"/>
+        <path d="M 22 0 V 10 M 32 0 V 10 M 42 0 V 10 M 22 54 V 64 M 32 54 V 64 M 42 54 V 64 M 0 22 H 10 M 0 32 H 10 M 0 42 H 10 M 54 22 H 64 M 54 32 H 64 M 54 42 H 64" opacity="0.7"/>
+      </g>
+      <text x="28" y="140" fill="#f0f6fc" font-size="24" font-weight="700">Embedded systems</text>
+      <text x="28" y="172" fill="#b6c3d3" font-size="17">Firmware, device bring-up</text>
+      <text x="28" y="196" fill="#b6c3d3" font-size="17">and data capture on real</text>
+      <text x="28" y="220" fill="#b6c3d3" font-size="17">hardware, not simulations.</text>
+    </g>
+  </g>
+</svg>

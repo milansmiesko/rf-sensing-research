@@ -1,46 +1,64 @@
-# RF sensing research
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="RF sensing research: a Fontys ICT research showcase covering 60 GHz radar, Wi-Fi sensing and embedded systems">
+</p>
 
-Can low-cost radio signals tell us something useful about what happens in a room, and how do we know when
-they can't?
+> **Portfolio overview.** This is exploratory research. The code, data, hardware set-up, methods and results
+> stay private, and nothing here claims a detection result or a product.
 
-This is a portfolio overview of my RF sensing research at Fontys ICT in Eindhoven (*RF Sensing & Frequency
-Exploration*, September 2026 – February 2027). The research itself (code, data, hardware set-up, methods and
-results) is kept private.
+## The problem
 
-**Status:** exploratory research. No detection result is claimed, and nothing here is a product claim.
+Cameras are precise, but they are intrusive and struggle in the dark or behind obstacles. Radio signals change
+as their surroundings change, so RF sensing can explore an environment without relying on conventional camera
+images.
 
-## Why RF sensing
+**The open question: how much reliable information can low-cost radio hardware give, and where are its limits?**
 
-Cameras are precise but intrusive, and they struggle in the dark or behind obstacles. RF sensing explores an
-environment through changes in radio signals, without relying on conventional camera images. The open question is how much reliable information low-cost radio hardware can give, and
-where its limits are.
+## What I explored
 
-## Areas
-
-- Radar sensing in the 60 GHz band
-- Wi-Fi sensing
-- Embedded systems: firmware, device bring-up and data capture on real hardware
+<img src="assets/areas.svg" width="100%" alt="Three research areas: radar in the 60 GHz band, Wi-Fi sensing, and embedded systems">
 
 ## How I work
 
-- Hypotheses and evaluation criteria are written down before data is collected.
-- Every result is recorded together with what it cannot support, including failed runs.
+<img src="assets/research-loop.svg" width="100%" alt="Research loop: question, criteria first, capture on real hardware, analyse, record the result and its limits">
+
+## Highlights
+
+| Highlight | What I did |
+|---|---|
+| **Real hardware** | Firmware, device bring-up and data capture on real radar and Wi-Fi hardware, not simulations. |
+| **Criteria first** | Hypotheses and evaluation criteria are written down before any data is collected. |
+| **Honest limits** | Every result is recorded together with what it cannot support, failed runs included. |
 
 ## What I learned so far
 
-- A measurable response to movement is not yet a detection. Telling *what* moved, reliably, is the harder
-  problem.
-- Repeatability has to be measured, not assumed.
+- **A response is not a detection.** A measurable response to movement is only the start; telling reliably
+  *what* moved is the harder problem.
+- **Repeatability is measured, not assumed.**
 
-## Skills
+## What stays private
 
-Embedded bring-up and firmware · RF and radar fundamentals · Wi-Fi sensing · Python data capture and analysis ·
-experiment design · technical writing
+Source code and firmware · raw recordings and datasets · hardware set-up and configurations · experiment
+protocols and analysis methods · detailed results.
 
-## About
+Keeping these private leaves the research open for later publication and further development.
 
-Research by Milan Smieško as part of ICT studies at Fontys University of Applied Sciences. I used supervised
-AI coding assistants for parts of the tooling and for document review; the experiment design, operation and
-conclusions are mine.
+## Skills demonstrated
+
+| Area | Skills |
+|---|---|
+| Hardware | Embedded bring-up and firmware · RF and radar fundamentals · Wi-Fi sensing |
+| Research | Experiment design · reporting results with their limits |
+| Software | Python data capture and analysis · technical writing |
+
+## Context
+
+A personal research project within my ICT studies at Fontys University of Applied Sciences in Eindhoven:
+*RF Sensing & Frequency Exploration*, September 2026 – February 2027.
+
+I used supervised AI coding assistants for parts of the tooling and for document review. The experiment design,
+operation and conclusions are mine.
+
+Interested in RF sensing, embedded systems or applied research?
+[Connect with me on LinkedIn](https://www.linkedin.com/in/milansmiesko).
 
 © Milan Smieško. All rights reserved.
